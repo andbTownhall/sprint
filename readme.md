@@ -2,6 +2,8 @@
 
 A small web application for submitting requests to a town hall and managing resident accounts. It has a static HTML, CSS, and JavaScript frontend and a Node.js/Express API backed by Microsoft SQL Server.
 
+**Deployed application:** [Open the Townhall Online System](https://andbtownhall.github.io/sprint/)
+
 ## Features
 
 - Submit a service request as a guest or logged-in user.
